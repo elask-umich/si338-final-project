@@ -65,6 +65,12 @@
     font-weight: 500;
 }
 
+
+/* Reference Page */
+figcaption#screenread-only {
+    display: none;
+}
+
 /* Links & General styling */
 a {
     text-decoration: none;
