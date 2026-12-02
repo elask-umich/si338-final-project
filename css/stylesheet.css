@@ -1,0 +1,129 @@
+
+/* Catalogue Page */
+.catalogue-gallery {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    align-items: start;
+    overflow-x: scroll;
+    gap: 10%;
+    margin-left: 15%;
+    padding: 5% 0%;
+}
+
+.gallery-card {
+    max-width: min-content;
+    overflow-wrap: anywhere;
+}
+
+.gallery-card img {
+    height: 350px;
+    width: auto;
+    max-width: none;
+    object-fit: contain;
+    border: solid 3px #5F3A19;
+    display: block;
+}
+
+/* Home/Index Page */
+.home-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0rem 3rem;
+    justify-items: center;
+    align-items: start;
+}
+
+.home-container aside {
+    grid-column: 2 / -2;
+    text-align: center;
+    padding: 0rem 3rem;
+}
+
+.home-container img:nth-child(2){
+
+    grid-column-start: 1;
+}
+.home-container img:nth-child(3) {
+    grid-column-start: 4;
+}
+
+.home-container img:nth-child(5) {
+    grid-column-start: 1;
+}
+
+.home-container img:nth-child(5) {
+    grid-column-start: 4;
+}
+
+#home-image{
+    border: solid 3px #5F3A19;
+    width: 300px;
+    height: auto;
+    max-height: none;
+
+}
+
+.home-about {
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Links & General styling */
+a {
+    text-decoration: none;
+    color: #5F3A19;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4rem 2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 3rem;
+    padding-right: 4rem;
+    
+}
+
+nav a {
+    font-size: 21px;
+    font-weight: 500;
+}
+
+.nav-active {
+    text-decoration: underline 2px;
+    color: #2D4B78;
+}
+
+h1 {
+    color: #5F3A19;
+    font-weight: 900;
+    font-size: 48px;
+}
+
+h2 {
+    color: #87632D;
+    font-size: 28px;
+    text-align: center;
+    padding: 2rem;
+}
+
+
+.page-divider {
+    max-height: 75px;
+    justify-self: center;
+}
+
+footer {
+    background-color: #2D4B78;
+    color: #FFFBED;
+    text-align: center;
+    padding: 5rem;
+    position: static;
+    margin-top: 1rem;
+}
