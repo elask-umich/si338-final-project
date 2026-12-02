@@ -40,12 +40,8 @@
     padding: 0rem 3rem;
 }
 
-.home-container img:nth-child(2){
-
-    grid-column-start: 1;
-}
 .home-container img:nth-child(3) {
-    grid-column-start: 4;
+    grid-row-start: 1;
 }
 
 .home-container img:nth-child(5) {
