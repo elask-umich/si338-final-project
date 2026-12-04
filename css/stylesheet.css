@@ -1,5 +1,13 @@
 
 /* Catalogue Page */
+.catalogue-container {
+    display: grid;
+    grid-template-columns: 15% minmax(0, 1fr);
+    align-items: start;
+    padding: 5% 2.5%;
+    gap: 2%;
+}
+
 .catalogue-gallery {
     display: grid;
     grid-auto-flow: column;
@@ -7,8 +15,6 @@
     align-items: start;
     overflow-x: scroll;
     gap: 10%;
-    margin-left: 15%;
-    padding: 5% 0%;
 }
 
 .gallery-card {
@@ -22,7 +28,26 @@
     max-width: none;
     object-fit: contain;
     border: solid 3px #5F3A19;
+    border-radius: 12px;
     display: block;
+}
+
+/* catalogue filter menu */
+.catalogue-filter {
+    border-radius: 12px;
+    padding: 1rem;
+    background-color: #253B15;
+    color: #FFFBED;
+    
+    h3 {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    .filter-options {
+        list-style: none;
+        padding: .5rem;
+    }
 }
 
 /* Home/Index Page */
@@ -54,6 +79,7 @@
 
 #home-image{
     border: solid 3px #5F3A19;
+    border-radius: 12px;
     width: 300px;
     height: auto;
     max-height: none;
@@ -122,8 +148,9 @@ h2 {
 }
 
 footer {
-    background-color: #2D4B78;
+    background-color: #253B15;
     color: #FFFBED;
+    font-size: 20px;
     text-align: center;
     padding: 5rem;
     position: static;
