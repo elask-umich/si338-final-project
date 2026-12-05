@@ -60,21 +60,15 @@
 }
 
 .home-container aside {
-    grid-column: 2 / -2;
+    grid-column: 2 / 4;
     text-align: center;
     padding: 0rem 3rem;
 }
 
-.home-container img:nth-child(3) {
-    grid-row-start: 1;
-}
-
-.home-container img:nth-child(5) {
-    grid-column-start: 1;
-}
-
-.home-container img:nth-child(5) {
-    grid-column-start: 4;
+.home-images {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
 }
 
 #home-image{
