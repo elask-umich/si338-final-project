@@ -3,7 +3,7 @@ document.getElementById("year").innerHTML = new Date().getFullYear();
 
 // makes catalogue cards clickable and link to their subpage
 document.querySelector("#card-1").addEventListener("click", function(event) {
-    window.location.href = "/subpage-card1.html";
+    window.location.href = "./subpage-card1.html";
 
     console.log("Clicked on gallery card with link:", this.dataset.link);
 });
