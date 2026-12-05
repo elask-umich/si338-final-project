@@ -1,7 +1,62 @@
+// reused from client-deliverable #3, updates footer year 
 document.getElementById("year").innerHTML = new Date().getFullYear();
 
+// makes catalogue cards clickable and link to their subpage
+document.querySelector("#card-1").addEventListener("click", function(event) {
+    window.location.href = "/subpage-card1.html";
 
-// I used codex to help me build this filtering function and explain the syntax to me.
+    console.log("Clicked on gallery card with link:", this.dataset.link);
+});
+
+document.querySelector("#card-2").addEventListener("click", function(event) {
+    window.location.href = "/subpage-card2.html";
+
+    console.log("Clicked on gallery card with link:", this.dataset.link);
+});
+
+document.querySelector("#card-3").addEventListener("click", function(event) {
+    window.location.href = "/subpage-card3.html";
+
+    console.log("Clicked on gallery card with link:", this.dataset.link);
+});
+
+document.querySelector("#card-4").addEventListener("click", function(event) {
+    window.location.href = "/subpage-card4.html";
+
+    console.log("Clicked on gallery card with link:", this.dataset.link);
+});
+
+document.querySelector("#card-5").addEventListener("click", function(event) {
+    window.location.href = "/subpage-card5.html";
+
+    console.log("Clicked on gallery card with link:", this.dataset.link);
+});
+
+document.querySelector("#card-6").addEventListener("click", function(event) {
+    window.location.href = "/subpage-card7.html";
+
+    console.log("Clicked on gallery card with link:", this.dataset.link);
+});
+
+document.querySelector("#card-8").addEventListener("click", function(event) {
+    window.location.href = "/subpage-card8.html";
+
+    console.log("Clicked on gallery card with link:", this.dataset.link);
+});
+
+document.querySelector("#card-9").addEventListener("click", function(event) {
+    window.location.href = "/subpage-card9.html";
+
+    console.log("Clicked on gallery card with link:", this.dataset.link);
+});
+
+document.querySelector("#card-10").addEventListener("click", function(event) {
+    window.location.href = "/subpage-card10.html";
+
+    console.log("Clicked on gallery card with link:", this.dataset.link);
+});
+
+// I used codex to help me build this filtering function and explain the syntax to me
 document.addEventListener("DOMContentLoaded", function() {
     const filterMenu = document.querySelector("#catalogue-filter");
 
