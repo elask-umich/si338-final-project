@@ -129,7 +129,7 @@
     }
 }
 
-button {
+.previous, .next {
     border: #2d4b78 2px solid;
     border-radius: 14px;
     background-color: #FFFBED;
