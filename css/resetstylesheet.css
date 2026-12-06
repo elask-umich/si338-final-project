@@ -2,6 +2,10 @@
 /* This style reset was sourced from Josh Comeau's online custom css reset 
 I personally implemented the body styling */
 
+html {
+    interpolate-size: allow-keywords;
+}
+
 body {
     font-family:'adobe-jenson-pro', Times, serif;
     font-style: normal;
