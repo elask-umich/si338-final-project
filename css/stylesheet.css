@@ -12,7 +12,10 @@
     display: flex;
     align-items: flex-start;
     overflow-x: scroll;
+    scrollbar-width: none;
     gap: 2rem;
+    padding-left: 1.5rem;
+    padding-bottom: 5rem;
 }
 
 .timeline-group {
@@ -30,6 +33,11 @@
 .gallery-card {
     max-width: min-content;
     overflow-wrap: anywhere;
+    transition: transform 0.02s ease-in-out;
+}
+
+.catalogue-gallery .gallery-card:hover{
+    transform: scale(1.05);
 }
 
 .gallery-card img {
@@ -68,9 +76,10 @@
     color: #3d230d;
     border: #3d230d 2px solid;
     
-    h3 {
+    > h3 {
         text-decoration: underline;
         text-underline-offset: 3px;
+        font-size: 20px;
     }
 
     .filter-options {
@@ -84,23 +93,20 @@
 }
 
 .progress-container {
-  position: fixed;
-  justify-self: center;
-  border-radius: 25px;
-  width: 70%;
-  margin-left: 20%;
-  height: 9px;
-  background: #FFFBED;
-  z-index: 1000;
+    width: 78%;
+    margin-left: 19%;
+    border-radius: 25px;
+    height: 9px;
+    background: #FFFBED;
+    overflow: hidden;
 }
 
-
 .progress-bar {
-  height: 100%;
-  width: 0%;
-  border-radius: 25px;
-  background: #2d4b78;
-  transition: width 0.05s ease-out;
+    width: 0%;
+    height: 100%;
+    border-radius: 25px;
+    background: #2d4b78;
+    transition: width 0.05s ease-out;
 }
 
 /* subpage styling */
@@ -127,8 +133,8 @@ button {
     border: #2d4b78 2px solid;
     border-radius: 14px;
     background-color: #FFFBED;
-    padding: 1rem;
-    font-weight: bold;
+    padding: .5rem;
+    font-weight: bolder;
 }
 
 .next {

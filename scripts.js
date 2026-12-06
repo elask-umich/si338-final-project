@@ -78,18 +78,13 @@ gallery.addEventListener("scroll", () => {
 // I used codex to help me build this filtering function and explain the syntax to me. This function is complex and I had to debug it with help. I also used codex to help me build the updateTimeline function which reorganizes the timeline headings based on the filtered gallery cards.
 document.addEventListener("DOMContentLoaded", function() {
     const filterMenu = document.querySelector("#catalogue-filter");
+    const timelineGroups = document.querySelector(".timeline-group");
 
-    const checkboxes = filterMenu.querySelectorAll(
-        "input[type='checkbox']"
-    );
-
-    const galleryCards = document.querySelectorAll(
-        ".catalogue-gallery .gallery-card"
-    );
+    const checkboxes = filterMenu.querySelectorAll("input[type='checkbox']");
+    const galleryCards = document.querySelectorAll(".catalogue-gallery .gallery-card");
 
     function filterCatalogue() {
         const selectedCenturies = Array.from(filterMenu.querySelectorAll("input[name='century']:checked")).map(checkbox => checkbox.value);
-
         const selectedCountries = Array.from(filterMenu.querySelectorAll("input[name='country']:checked")).map(checkbox => checkbox.value);
 
         galleryCards.forEach(function(card) {
@@ -97,7 +92,6 @@ document.addEventListener("DOMContentLoaded", function() {
             const country = card.dataset.country;
 
             const matchesCentury = selectedCenturies.length === 0 || selectedCenturies.includes(century);
-
             const matchesCountry = selectedCountries.length === 0 || selectedCountries.includes(country);
 
             if (matchesCentury && matchesCountry) {
@@ -110,34 +104,20 @@ document.addEventListener("DOMContentLoaded", function() {
         updateTimeline();
     }
 
-    function updateTimeline() {
-        let startColumn = 1;
+        function updateTimeline() {
+        timelineGroups.forEach(function(group) {
+            const cards = group.querySelectorAll(".gallery-card");
+            const hasVisibleCards = Array.from(cards).some(function(card) {return card.style.display !== "none";});
 
-        timelineHeadings.forEach(function(heading) {
-            const visibleCards = Array.from(galleryCards).filter(function(card) {
-                return heading.classList.contains(card.dataset.era) && card.style.display !== "none";
-            });
-
-            if (visibleCards.length === 0) {
-                heading.style.display = "none";
+            if (hasVisibleCards) {
+                group.style.display = "";
             } else {
-                heading.style.display = "flex";
-                heading.style.gridColumn = `${startColumn} / span ${visibleCards.length}`;
-
-                visibleCards.forEach(function(card, index) {
-                    card.style.gridColumn = startColumn + index;
-                    card.style.gridRow = "2";
-                });
-
-                startColumn += visibleCards.length;
+                group.style.display = "none";
             }
-        });
-    }
+         });
+        }
 
-    checkboxes.forEach(function(checkbox) {
-        checkbox.addEventListener("change", filterCatalogue);
-    });
-
+    checkboxes.forEach(function(checkbox) {checkbox.addEventListener("change", filterCatalogue);});
     filterCatalogue();
 
 });
