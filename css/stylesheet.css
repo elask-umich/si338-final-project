@@ -172,7 +172,7 @@ button {
     gap: 1rem;
 }
 
-#home-image{
+.home-image {
     border: solid 3px #3d230d;
     border-radius: 12px;
     width: 300px;
@@ -350,4 +350,8 @@ footer {
     > p {
         color: #FFFBED;
     }
+}
+
+html {
+    /* interpolate-size: allow-keywords; */
 }
